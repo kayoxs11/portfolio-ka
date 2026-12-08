@@ -50,9 +50,10 @@ export function PaletteSection({ c }: { c: CaseStudy }) {
 
 export function InfoSection({ p, c }: { p: Project; c: CaseStudy }) {
   const info: [string, string | undefined][] = [[t.sections.concept, p.concept], [t.sections.personality, p.personality], [t.sections.audience, p.audience], [t.sections.direction, p.direction]]
+  const rows = info.filter(([, value]) => Boolean(value))
   return <section className="bc-info" style={themeVars(c)} aria-label="Sobre o projeto">
     <Reveal>{p.segment && <p className="bc-seg">{p.segment}</p>}<h2>{p.title}</h2></Reveal>
-    <Reveal><dl>{info.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value || '[Adicione esta informação do projeto.]'}</dd></div>)}</dl></Reveal>
+    <Reveal><dl>{rows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></Reveal>
   </section>
 }
 

@@ -1,12 +1,24 @@
 import type { Project, Slot } from '../types'
 
-// Replace the neutral SVGs and bracketed copy with client-supplied work.
 const cover = (file: string, alt: string): Slot => ({ file, label: 'Imagem de capa do projeto', ready: true, alt })
 
 export const projects: Project[] = [
-  { id: '01', slug: 'projeto-01', title: '[Projeto 01]', accent: '#C1DCD7', segment: '[Categoria do projeto]', image: cover('capa.svg', 'Arte provisória para o projeto 01'), single: { w: 1200, h: 900 } },
-  { id: '02', slug: 'projeto-02', title: '[Projeto 02]', accent: '#F9E2E8', segment: '[Categoria do projeto]', image: cover('capa.svg', 'Arte provisória para o projeto 02') },
-  { id: '03', slug: 'projeto-03', title: '[Projeto 03]', accent: '#F9EEC1', segment: '[Categoria do projeto]', image: cover('capa.svg', 'Arte provisória para o projeto 03') },
-  { id: '04', slug: 'projeto-04', title: '[Projeto 04]', accent: '#C1DCD7', segment: '[Categoria do projeto]', image: cover('capa.svg', 'Arte provisória para o projeto 04') },
-  { id: '05', slug: 'projeto-05', title: '[Projeto 05]', accent: '#F9E2E8', segment: '[Categoria do projeto]', image: cover('capa.svg', 'Arte provisória para o projeto 05') },
+  {
+    id: '01', slug: 'tactgear', title: 'TACTGEAR', accent: '#677C1A', segment: 'Equipamentos táticos e acessórios',
+    concept: 'Identidade visual para uma marca de equipamentos táticos e acessórios.',
+    direction: 'Preto, verde oliva e cinza claro formam uma linguagem de alto contraste.',
+    image: cover('store-portrait.jpeg', 'Aplicação da marca TACTGEAR em uma loja de equipamentos táticos'),
+  },
+  {
+    id: '02', slug: 'tactica-tech', title: 'TACTICA TECH', accent: '#C3C3C3', segment: 'Identidade visual · manutenção de armamento',
+    concept: 'Identidade visual da TACTICA TECH, com aplicações para fachada, oficina e materiais impressos.',
+    direction: 'Preto, grafite, cinza e branco dão forma a uma apresentação industrial.',
+    image: cover('storefront.png', 'Fachada da TACTICA TECH ao entardecer'),
+  },
+  {
+    id: '03', slug: 'ta-tc', title: 'TA TC', accent: '#D3AF37', segment: 'Patches e uniformes',
+    concept: 'Identidade visual TA TC e aplicações em patches, uniformes e embalagens.',
+    direction: 'Preto, dourado e verde lima compõem a paleta da marca.',
+    image: cover('storefront.jpeg', 'Fachada da loja TA TC com a identidade visual aplicada'),
+  },
 ]

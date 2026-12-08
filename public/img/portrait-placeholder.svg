@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
   <title id="title">Espaço reservado para retrato</title><desc id="desc">Composição editorial em tons pastel aguardando uma fotografia de Kássio José.</desc>
-  <rect width="1200" height="1500" rx="60" fill="#F9E2E8"/><circle cx="920" cy="310" r="210" fill="#F9EEC1"/><path d="M0 1080c215-180 383-172 565-38s325 158 635-24v482H0z" fill="#C1DCD7"/>
+  <rect width="1200" height="1500" rx="60" fill="#EAE9EB"/><circle cx="920" cy="310" r="210" fill="#D3AF37"/><path d="M0 1080c215-180 383-172 565-38s325 158 635-24v482H0z" fill="#677C1A"/>
   <circle cx="592" cy="610" r="210" fill="#FFFDF9"/><path d="M232 1300c14-280 146-440 360-440s347 160 360 440" fill="#FFFDF9"/>
   <g fill="#1F1D1B" font-family="Georgia,serif" text-anchor="middle"><text x="600" y="1410" font-size="44">Retrato de Kássio José</text><text x="600" y="1465" font-size="25">substitua por uma fotografia</text></g>
 </svg>
