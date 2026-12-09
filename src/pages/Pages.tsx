@@ -17,7 +17,7 @@ export function Home() {
     <section className="hero">
       <div><p className="kick">{t.hero.kicker}</p><h1>{t.hero.title.map((line, i) => <span key={i} className="ln" style={{ animationDelay: `${i * .12}s` }}>{line}</span>)}</h1>
         <p className="lead">{t.hero.intro}</p></div>
-      <div className="herovis"><img className="hphoto" src="/projects/tactgear/store-portrait.jpeg" alt="Aplicação da identidade visual TACTGEAR em uma loja de equipamentos táticos" width="1402" height="1122" fetchPriority="high" /></div>
+      <div className="herovis"><img className="hphoto" src={person.photo} alt={person.portraitAlt} width={person.photoWidth} height={person.photoHeight} fetchPriority="high" /></div>
     </section>
     <section className="sec bio"><Reveal><h2>{t.know}</h2></Reveal>
       <div className="biog"><Reveal><p className="drop">{person.biography[0]}</p></Reveal><Reveal><p className="pull">{person.biography[1]}</p></Reveal></div></section>
@@ -49,7 +49,7 @@ export function ProjectPage() {
 export function About() {
   useTitle('Sobre')
   const a = t.about
-  return (<Page><section className="sec two"><div className="herovis"><img className="hphoto" src="/img/portrait-placeholder.svg" alt={a.portrait} width="1200" height="1500" loading="lazy" /></div>
+  return (<Page><section className="sec two"><div className="herovis"><img className="hphoto" src={person.photo} alt={a.portrait} width={person.photoWidth} height={person.photoHeight} loading="lazy" /></div>
     <div><h1 className="h1">{a.title}</h1><p className="lead">{person.introduction}</p><p className="muted">{person.biography[2]}</p>
       <div className="abl">{a.blocks.map(b => <div key={b.title}><h2>{b.title}</h2><p className="muted">{b.text}</p></div>)}</div></div></section></Page>)
 }

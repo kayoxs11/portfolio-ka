@@ -26,6 +26,6 @@ npm run preview
 - `public/projects/tactica-tech/`: TACTICA TECH images, logo, and palette.
 - `public/projects/ta-tc/`: TA TC images, logo, and palette.
 - `public/fonts/`: typefaces supplied with the project work.
-- `public/img/portrait-placeholder.svg`: temporary profile illustration; replace it when a personal photo is supplied.
+- `public/img/foto.jpeg`: Kássio’s profile photo, used on the home and About pages.
 
 The project uses the original React 18, TypeScript, Vite, React Router DOM, Framer Motion, and Lucide React stack in the independent GitHub repository kayoxs11/portfolio-ka, with the content ready for an independent Vercel deployment.
