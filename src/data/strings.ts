@@ -1,21 +1,22 @@
 // Personal details and shared interface copy are configured here.
 export const person = {
-  name: 'Kássio José',
-  role: 'Portfólio de projetos',
-  introduction: '[Adicione aqui uma apresentação pessoal de Kássio.]',
+  name: 'Kássio Campos',
+  role: 'Design gráfico · Segurança privada',
+  introduction: 'Meu nome é Kássio Campos. Sou uma pessoa curiosa, dedicada e que acredita que o conhecimento nunca é demais. Gosto de estudar diferentes áreas, adquirir novas experiências e aprender um pouco de tudo. Atualmente, tenho me dedicado ao design gráfico, buscando desenvolver minha criatividade, aprimorar minhas habilidades e transformar ideias em projetos. Também atuo na área de segurança privada, onde valorizo a responsabilidade, a disciplina e a atenção.',
   biography: [
-    '[Adicione aqui a biografia de Kássio.]',
-    '[Inclua aqui interesses pessoais e trajetória.]',
-    '[Inclua aqui formação acadêmica e experiência profissional.]',
+    'Nos meus momentos livres, gosto de praticar o tiro esportivo, uma atividade que exige concentração, disciplina e precisão.',
+    'Tenho como objetivo crescer profissionalmente, ampliar meus conhecimentos e contribuir para o desenvolvimento dos serviços da papelaria, especialmente na área de design e personalização.',
+    'Acredito que cada habilidade adquirida representa uma nova oportunidade de evolução e que nunca devemos deixar de aprender.',
   ],
-  interests: ['[Interesse 1]', '[Interesse 2]', '[Interesse 3]', '[Interesse 4]'],
-  portraitAlt: 'Ilustração provisória enquanto uma foto de Kássio não é adicionada.',
+  interests: ['Estamparia', 'Serigrafia', 'Papelaria', 'Tiro esportivo'],
+  portraitAlt: 'Ilustração provisória, aguardando a foto de Kássio Campos.',
 }
 
 export const contacts = {
-  instagram: '',
+  instagram: 'https://www.instagram.com/presence_reserva',
   email: '',
-  whatsapp: '',
+  whatsapp: '5581996188097',
+  whatsappLabel: '+55 (81) 99618-8097',
 }
 
 export const t = {
@@ -23,7 +24,7 @@ export const t = {
   hero: {
     kicker: 'Portfólio · Identidade visual',
     title: ['Ideias que', 'ganham', 'presença.'],
-    intro: 'Três projetos de identidade visual e suas aplicações, reunidos no portfólio de Kássio José.',
+    intro: person.introduction,
   },
   know: 'Conhecendo Kássio',
   interests: 'Interesses',
@@ -41,10 +42,15 @@ export const t = {
   prev: 'Anterior', next: 'Próximo',
   notFound: { title: 'Página não encontrada', text: 'Essa página saiu do enquadramento.', back: 'Voltar ao início' },
   about: {
-    title: 'Sobre', portrait: 'Ilustração provisória de perfil', more: 'Trajetória', pending: 'Adicione informações de Kássio.',
-    blocks: ['Formação acadêmica', 'Experiência profissional', 'Habilidades e ferramentas', 'Áreas de interesse'],
+    title: 'Sobre', portrait: 'Ilustração provisória, aguardando a foto de Kássio Campos.', more: 'Trajetória', pending: 'Informação ainda não fornecida.',
+    blocks: [
+      { title: 'Formação acadêmica', text: 'Informação ainda não fornecida.' },
+      { title: 'Atuação profissional', text: 'Segurança privada.' },
+      { title: 'Habilidades e ferramentas', text: 'Em desenvolvimento na área de design gráfico.' },
+      { title: 'Áreas de interesse', text: 'Estamparia, serigrafia, papelaria e tiro esportivo.' },
+    ],
     cv: 'Currículo em PDF (em breve)',
   },
-  contact: { title: 'Contato', text: 'Entre em contato com Kássio José.', none: 'Os canais de contato serão divulgados em breve.' },
+  contact: { title: 'Contato', text: 'Entre em contato com Kássio Campos.', none: 'Os canais de contato serão divulgados em breve.' },
   footer: 'Todos os direitos reservados.', footNav: 'Navegação', contactTitle: 'Contato',
 }

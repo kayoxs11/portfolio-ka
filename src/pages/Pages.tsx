@@ -51,7 +51,7 @@ export function About() {
   const a = t.about
   return (<Page><section className="sec two"><div className="herovis"><img className="hphoto" src="/img/portrait-placeholder.svg" alt={a.portrait} width="1200" height="1500" loading="lazy" /></div>
     <div><h1 className="h1">{a.title}</h1><p className="lead">{person.introduction}</p><p className="muted">{person.biography[2]}</p>
-      <div className="abl">{a.blocks.map(b => <div key={b}><h2>{b}</h2><p className="muted">{a.pending}</p></div>)}</div></div></section></Page>)
+      <div className="abl">{a.blocks.map(b => <div key={b.title}><h2>{b.title}</h2><p className="muted">{b.text}</p></div>)}</div></div></section></Page>)
 }
 
 export function Contact() {

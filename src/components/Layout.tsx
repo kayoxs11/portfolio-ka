@@ -7,7 +7,7 @@ import { t, contacts, person } from '../data/strings'
 export const contactLinks = () => [
   contacts.instagram && { k: 'Instagram', href: contacts.instagram, label: contacts.instagram.replace(/^https?:\/\/(www\.)?/, ''), Icon: Instagram },
   contacts.email && { k: 'E-mail', href: `mailto:${contacts.email}`, label: contacts.email, Icon: Mail },
-  contacts.whatsapp && { k: 'WhatsApp', href: `https://wa.me/${contacts.whatsapp.replace(/\D/g, '')}`, label: 'WhatsApp', Icon: MessageCircle },
+  contacts.whatsapp && { k: 'WhatsApp', href: `https://wa.me/${contacts.whatsapp.replace(/\D/g, '')}`, label: contacts.whatsappLabel, Icon: MessageCircle },
 ].filter(Boolean) as { k: string; href: string; label: string; Icon: typeof Mail }[]
 
 export function Header() {
