@@ -1,12 +1,13 @@
 import { Link, useParams } from 'react-router-dom'
 import { useEffect } from 'react'
-import { ArrowRight, ArrowLeft } from 'lucide-react'
+import { ArrowRight, ArrowLeft, ArrowUpRight } from 'lucide-react'
 import { Page, Reveal, contactLinks } from '../components/Layout'
 import { Card } from '../components/Project'
 import BrandCase from '../components/Case'
 import { cases } from '../data/cases'
 import { projects } from '../data/projects'
 import { t, person } from '../data/strings'
+import type { Project } from '../types'
 
 const useTitle = (s: string) => useEffect(() => { document.title = `${s} · ${person.name}` }, [s])
 const tints = ['#E6EAD8', 'var(--pink)', '#F1E8CA', '#D6D9CA']
@@ -41,9 +42,20 @@ export function ProjectPage() {
   useTitle(p?.title ?? 'Projeto')
   if (!p) return <NotFound />
   const prev = projects[(i - 1 + projects.length) % projects.length], next = projects[(i + 1) % projects.length]
-  return (<Page><BrandCase p={p} c={cases[p.slug]} />
+  const c = cases[p.slug]
+  return (<Page>{c ? <BrandCase p={p} c={c} /> : <SiteCase p={p} />}
     <nav className="pn" aria-label="Projetos"><Link to={`/projetos/${prev.slug}`}><ArrowLeft size={18} /> {t.prev}: {prev.title}</Link><Link to={`/projetos/${next.slug}`}>{t.next}: {next.title} <ArrowRight size={18} /></Link></nav>
   </Page>)
+}
+
+function SiteCase({ p }: { p: Project }) {
+  const info: [string, string | undefined][] = [[t.sections.concept, p.concept], [t.sections.direction, p.direction]]
+  return (<div className="site" style={{ ['--a' as string]: p.accent }}>
+    <section className="phead"><p className="bc-seg">{p.segment}</p><h1>{p.title}</h1></section>
+    <div className="pimg"><Reveal><img className="img" src={`/projects/${p.slug}/${p.image.file}`} alt={p.image.alt} width={p.single?.w} height={p.single?.h} fetchPriority="high" /></Reveal></div>
+    <section className="sec narrow"><dl className="site-info">{info.filter(([, v]) => v).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      {p.url && <a className="btn" href={p.url} target="_blank" rel="noopener noreferrer">{t.visit}: {p.url.replace(/^https?:\/\//, '')} <ArrowUpRight size={18} aria-hidden /></a>}</section>
+  </div>)
 }
 
 export function About() {

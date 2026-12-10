@@ -6,6 +6,8 @@ export interface Project {
   image: Slot
   /** Single-image project (no brand case study): full-width card at the image's natural ratio. */
   single?: { w: number; h: number }
+  /** Live website for a web art-direction project. */
+  url?: string
 }
 
 /** An original supplied image, shown at its natural proportions. */
