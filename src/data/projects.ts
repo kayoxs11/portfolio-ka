@@ -22,11 +22,11 @@ export const projects: Project[] = [
     image: cover('storefront.jpeg', 'Fachada da loja TA TC com a identidade visual aplicada'),
   },
   {
-    id: '04', slug: 'predator', title: 'PREDATOR', accent: '#FF6A00', segment: 'Direção de arte · site',
-    concept: 'Direção de arte do site da PREDATOR, loja de airsoft e manutenções com rifles, pistolas, equipamentos táticos e serviços especializados.',
+    id: '04', slug: 'predador', title: 'PREDADOR', accent: '#FF6A00', segment: 'Direção de arte · site',
+    concept: 'Direção de arte do site da PREDADOR, loja de airsoft e manutenções com rifles, pistolas, equipamentos táticos e serviços especializados.',
     direction: 'Preto, laranja e branco sobre fotografia noturna em mata fechada, com títulos em caixa alta e alto contraste.',
     url: 'https://predator-tactical-design.lovable.app',
     single: { w: 1344, h: 591 },
-    image: cover('site.png', 'Página inicial do site PREDATOR com o título “Equipamento de elite para combates reais”'),
+    image: cover('site.png', 'Página inicial do site PREDADOR com o título “Equipamento de elite para combates reais”'),
   },
 ]

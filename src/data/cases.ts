@@ -14,7 +14,7 @@ const gallery = {
   'tactica-tech': [
     { kind: 'wide', img: img('tactica-tech', 'storefront.png', 1536, 1024, 'Fachada da TACTICA TECH ao entardecer') },
     { kind: 'pair', cols: '5fr 6fr', drop: 'b', align: 'start', a: img('tactica-tech', 'interior.png', 1448, 1086, 'Interior da TACTICA TECH com a identidade visual aplicada'), b: img('tactica-tech', 'identity.png', 1536, 1024, 'Aplicações da identidade TACTICA TECH em oficina') },
-    { kind: 'band', img: img('tactica-tech', 'business-card.jpeg', 1536, 1024, 'Cartão de visita e peças impressas TACTICA TECH') },
+    { kind: 'band', img: img('tactica-tech', 'business-card.jpeg', 1536, 1024, 'Frente e verso do cartão de visita TACTICA TECH, com logotipo, contatos e serviços') },
   ] satisfies Row[],
   'ta-tc': [
     { kind: 'wide', img: img('ta-tc', 'storefront.jpeg', 1536, 1024, 'Fachada da TA TC com a marca aplicada') },

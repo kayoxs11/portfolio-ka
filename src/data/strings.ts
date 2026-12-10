@@ -33,7 +33,7 @@ export const t = {
   interests: 'Interesses',
   port: {
     title: 'Projetos selecionados',
-    text: 'Identidades visuais para TACTGEAR, TACTICA TECH e TA TC, com aplicações em espaços, embalagens e materiais impressos, e a direção de arte do site PREDATOR.',
+    text: 'Identidades visuais para TACTGEAR, TACTICA TECH e TA TC, com aplicações em espaços, embalagens e materiais impressos, e a direção de arte do site PREDADOR.',
     link: 'Ver todos os projetos',
   },
   open: 'Abrir projeto',
