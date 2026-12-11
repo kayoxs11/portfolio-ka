@@ -21,6 +21,12 @@ const gallery = {
     { kind: 'pair', cols: '6fr 5fr', align: 'center', a: img('ta-tc', 'boot-packaging.jpeg', 1536, 1024, 'Bota, caixa e etiqueta da marca TA TC'), b: img('ta-tc', 'bag-packaging.jpeg', 1536, 1024, 'Sacola e embalagem TA TC para patches e uniformes') },
     { kind: 'solo', img: img('ta-tc', 'uniform.jpeg', 1024, 1536, 'Uniforme TA TC com a identidade aplicada') },
   ] satisfies Row[],
+  'kill-shot': [
+    { kind: 'wide', img: img('kill-shot', 'storefront.png', 1672, 941, 'Fachada da loja KILL SHOT Paintball Tactical School em preto e amarelo') },
+    { kind: 'pair', cols: '6fr 5fr', align: 'center', a: img('kill-shot', 'business-card.png', 1536, 1024, 'Frente e verso do cartão de visita KILL SHOT'), b: img('kill-shot', 'staff.png', 1536, 1024, 'Atendente com camiseta e boné KILL SHOT dentro da loja') },
+    { kind: 'band', img: img('kill-shot', 'billboard.png', 1672, 941, 'Outdoor KILL SHOT ao entardecer com os serviços da escola') },
+    { kind: 'wide', img: img('kill-shot', 'field.png', 1536, 1024, 'Instrutor KILL SHOT orientando um aluno no campo de paintball') },
+  ] satisfies Row[],
 }
 
 const montserrat = type
@@ -43,5 +49,16 @@ export const cases: Record<string, CaseStudy> = {
     gallery: gallery['ta-tc'], type: montserrat('Agressive', 'Agressive'), phrase: 'Patches e uniformes',
     palette: ['#000000', '#D3AF37', '#CFDA56'], paletteImg: img('ta-tc', 'palette.jpg', 320, 180, 'Paleta TA TC: preto #000000, dourado #D3AF37 e verde lima #CFDA56'),
     theme: { hero: '#000000', stripe: '#D3AF37', gal: '#F1F1EF', band: '#CFDA56', ink: '#17191B', info: '#000000', infoInk: '#FFFFFF', infoAccent: '#D3AF37', head: '#D3AF37' },
+  },
+  'kill-shot': {
+    slug: 'kill-shot', logo: img('kill-shot', 'logo.png', 3196, 1742, 'Logotipo KILL SHOT Paintball Tactical School com soldado em amarelo e respingos azul e verde'),
+    gallery: gallery['kill-shot'],
+    type: [
+      { role: 'primary', name: 'Checkpoint Charlie', key: 'checkpoint-charlie', live: "'Checkpoint Charlie'", accents: true },
+      { role: 'secondary', name: 'Montserrat Alternates ExtraBold', key: 'montserrat-alternates', live: "'Montserrat Alternates Portfolio'", accents: true },
+    ],
+    phrase: 'Paintball Tactical School',
+    palette: ['#FDEE07', '#A5A28E', '#231F20', '#1990C1', '#21A249', '#FFFFFF'], paletteImg: img('kill-shot', 'palette.png', 536, 1084, 'Paleta KILL SHOT: amarelo #FDEE07, cinza #A5A28E, preto #231F20, azul #1990C1, verde #21A249 e branco #FFFFFF'),
+    theme: { hero: '#FDEE07', stripe: '#231F20', gal: '#F1F1EF', band: '#231F20', ink: '#17191B', info: '#231F20', infoInk: '#FFFFFF', infoAccent: '#FDEE07', head: '#FDEE07' },
   },
 }

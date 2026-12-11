@@ -22,7 +22,13 @@ export const projects: Project[] = [
     image: cover('storefront.jpeg', 'Fachada da loja TA TC com a identidade visual aplicada'),
   },
   {
-    id: '04', slug: 'predador', title: 'PREDADOR', accent: '#FF6A00', segment: 'Direção de arte · site',
+    id: '04', slug: 'kill-shot', title: 'KILL SHOT', accent: '#FDEE07', segment: 'Identidade visual · escola de paintball',
+    concept: 'Identidade visual da KILL SHOT Paintball Tactical School, com aplicações em fachada, uniformes, cartões de visita, outdoor e campo de treinamento.',
+    direction: 'Amarelo, preto e cinza dominam a marca, com respingos de azul e verde que remetem às bolinhas de tinta.',
+    image: cover('storefront.png', 'Fachada da loja KILL SHOT Paintball Tactical School'),
+  },
+  {
+    id: '05', slug: 'predador', title: 'PREDADOR', accent: '#FF6A00', segment: 'Direção de arte · site',
     concept: 'Direção de arte do site da PREDADOR, loja de airsoft e manutenções com rifles, pistolas, equipamentos táticos e serviços especializados.',
     direction: 'Preto, laranja e branco sobre fotografia noturna em mata fechada, com títulos em caixa alta e alto contraste.',
     url: 'https://predator-tactical-design.lovable.app',

@@ -1,6 +1,6 @@
 ﻿# portfolio-kassio-jose
 
-Independent React, TypeScript, and Vite portfolio for Kássio José, adapted from the authorized `portfolio-lua` reference. It keeps the reference layout and interactions and presents the projects supplied by Kássio: TACTGEAR, TACTICA TECH, TA TC, and the PREDADOR website art direction.
+Independent React, TypeScript, and Vite portfolio for Kássio José, adapted from the authorized `portfolio-lua` reference. It keeps the reference layout and interactions and presents the projects supplied by Kássio: TACTGEAR, TACTICA TECH, TA TC, KILL SHOT, and the PREDADOR website art direction.
 
 ## Run locally
 
@@ -25,6 +25,7 @@ npm run preview
 - `public/projects/tactgear/`: TACTGEAR images, logo, and palette.
 - `public/projects/tactica-tech/`: TACTICA TECH images, logo, and palette.
 - `public/projects/ta-tc/`: TA TC images, logo, and palette.
+- `public/projects/kill-shot/`: KILL SHOT images, logo, and palette.
 - `public/projects/predador/`: PREDADOR website screenshot (the project links to https://predator-tactical-design.lovable.app).
 - `public/fonts/`: typefaces supplied with the project work.
 - `public/img/foto.jpeg`: Kássio’s profile photo, used on the home and About pages.
